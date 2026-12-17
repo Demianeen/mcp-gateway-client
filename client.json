@@ -1,0 +1,17 @@
+{
+  "client_id": "https://demianeen.github.io/mcp-gateway-client/client.json",
+  "client_name": "MCP gateway",
+  "client_uri": "https://github.com/Demianeen/mcp-gateway-client",
+  "redirect_uris": [
+    "http://127.0.0.1:54108/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
